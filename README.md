@@ -4,11 +4,28 @@ A revision guide for system design interviews: **400 questions with fully explai
 
 Every answer opens with a short **In short:** line you can say in the interview, then explains the concept in depth: how it works, code, comparison tables, diagrams, common pitfalls and likely follow-up questions. Answers are hidden in collapsible blocks, so you can **test yourself first** and then click to check.
 
-> **📈 [Open the interactive study tracker](https://akshayashokcode.github.io/System-Design-Interview-Questions-and-Answers/)**: mark questions ✓ Done or Revise, see your progress per topic, search every question, listen to answers read aloud, and continue where you left off.
->
-> **No account needed.** Your progress saves automatically on your device. Want to keep it safe and in sync across your devices? Sign in (optional).
+> **📈 [Open the interactive study tracker](https://akshayashokcode.github.io/System-Design-Interview-Questions-and-Answers/)**: a free web app for studying this repo, with progress tracking, search and read-aloud. No account needed; [see everything it does](#-study-tracker).
 
 Also see: **[Android](https://github.com/AkshayAshokCode/Android-Interview-Questions-and-Answers)** · **[iOS](https://github.com/AkshayAshokCode/iOS-Interview-Questions-and-Answers)** · **[AI](https://github.com/AkshayAshokCode/AI-Interview-Questions-and-Answers)** · **[DSA](https://github.com/AkshayAshokCode/DSA-Interview-Questions-and-Answers)**
+
+---
+
+## 📈 Study tracker
+
+The [study tracker](https://akshayashokcode.github.io/System-Design-Interview-Questions-and-Answers/) turns this repo into a study app. Everything below works without an account.
+
+- **Track your progress**: mark each question ✓ Done or Revise. Each topic shows a progress bar and done/revise counts, and the home page shows your overall progress.
+- **Revise list**: every question you marked Revise, from all topics, in one place.
+- **Continue where you left off**: the home page takes you straight back to the last question you studied.
+- **Test yourself first**: answers stay hidden until you open them, and fold away again when you mark a question Done or Revise. Expand all answers in one tap when you want to read straight through.
+- **Filter a topic** by Not started, Revise or Done.
+- **Search**: every question and answer across all topics, or just the topic you're in. Press `/` to jump to the search box.
+- **Listen**: hear a question and its answer read aloud, or play a whole topic, a filtered set or your Revise list. Pause, skip, pick where to start, and choose the voice and speed.
+- **Diagrams and links**: diagrams render in the page and open full screen with a tap; links between questions and topics stay inside the tracker.
+- **Switch tracks**: Android, iOS, System Design, AI and DSA share one tracker. Two tracks sit in the toggle; swap the second with ⇄.
+- **Dark mode**: follows your system setting, or switch it yourself.
+- **Install it and use it offline**: add it to your phone's home screen or your desktop like an app; questions you've opened stay available without a connection.
+- **Optional sync**: progress saves on your device automatically. Sign in with email to back it up and keep it in sync across your devices; you can delete your account and its data at any time.
 
 ---
 
